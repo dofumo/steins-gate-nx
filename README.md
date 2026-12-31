@@ -26,9 +26,13 @@ A port of STEINS;GATE (Steam) for the Nintendo Switch. Uses your own copy.
 4. To update, replace `sg-pc.nro` only.
 
 ## Gameplay footages captured on Switch v1
+(Plain game)
 <img width="1280" height="720" alt="2026123110185100" src="https://github.com/user-attachments/assets/7ae83910-eb73-4a2e-bf78-a70da6f68e67" />
-
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e1663372-e520-4ce1-9569-ccbf2dc6602c" />
+
+(Steam Improvement Patch)
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e9178b54-9dc9-45f4-a2cc-ba8c867179ca" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3ff6c287-a6f8-4714-b505-9fe832972c90" />
 
 
 (Vietnamese patch)
