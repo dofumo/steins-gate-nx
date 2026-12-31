@@ -1,4 +1,4 @@
-Since Elite and Reboot are on the switch, the publisher wouldn't release the original version to compete with them. Fucks corporate shits..
+Since Elite and Reboot are on the switch, the publisher won't release the original version to compete with them. Screw them!!
 
 This port run on a modified version of [impacto](https://github.com/CommitteeOfZero/impacto), MAGES. engine reimplementation made by The Committee of Zero. Language patches and mods supported.  
 
