@@ -1,37 +1,40 @@
-# sg-pc 1.6.1 - complete source
+Since Elite and Reboot is on switch, the publisher wouldn't release the original version to compete with them. Fucks corporate shits..
 
-- `src/` : the whole source, unedited, exactly what the 1.6.1 `sg-pc.nro` was built from
-- `symbols/sg-pc-1.6.1.elf` : the same program with function names, for crash reports
-- `my-changes.patch` : only what was changed for this port
-- `build.sh` : builds `sg-pc.nro`
+The port runs on a modified version of [impacto](https://github.com/CommitteeOfZero/impacto), MAGES. engine reimplementation made by The Committee of Zero.
 
-## Build (Linux or WSL)
+# STEINS;GATE NX
 
-Needs devkitPro (Switch tools, plus the switch- packages mesa, ffmpeg, libass, harfbuzz, freetype, libwebp, libogg,
-libvorbis), cmake, ninja and a full clone of vcpkg.
+STEINS;GATE (Steam) on the Nintendo Switch. Uses your own copy.
+
+## Resources used: 
+
+[impacto](https://github.com/CommitteeOfZero/impacto), [devkitPro](https://devkitpro.org/), [libnx](https://github.com/switchbrew/libnx),
+  [Mesa](https://github.com/devkitPro/mesa) (OpenGL), [SDL3](https://github.com/libsdl-org/SDL), [OpenAL Soft](https://github.com/kcat/openal-soft),
+  [FFmpeg](https://github.com/FFmpeg/FFmpeg), [libbink2](https://github.com/raynorpat/libbink2), [libass](https://github.com/libass/libass)
+
+# TESTED ON
+- Plain game
+- [Committee of Zero improvement patch](https://github.com/CommitteeOfZero/sghd-patch/releases)
+- [Gero Saga Vietnamese patch](https://gerosaga.com/post/hoan-thanh-steinsgate-viet-hoa-5) 
+
+## Install
+
+1. Extract `sg-pc-switch.zip` into `/switch`.
+2. Copy your Steam folder's contents (patched on the PC or not) into `/switch/sg-pc/game`.
+3. To update, replace `sg-pc.nro` only.
+
+## Build
+
+Linux or WSL with [devkitPro](https://devkitpro.org/), cmake, ninja and [vcpkg](https://github.com/microsoft/vcpkg):
 
     export VCPKG_ROOT=/path/to/vcpkg DEVKITPRO=/opt/devkitpro
     ./build.sh
 
-## Where things are (in src/)
 
-- `src/nx/nx.cpp` : Switch side (folders, HOME, closing, log)
-- `src/games/sghd/` : phone, TIPS, CONFIG, title, questions
-- `src/games/mo6tw/systemmenu.cpp`, `src/games/mo6twpc/savemenu.cpp`, `src/games/cc/backlogmenu.cpp` : menus
-- `src/profile/patchoptions.cpp`, `profiles/sg-pc/patches.lua` : the Vietnamese (Gero Saga) and Committee of Zero patches
-- `src/vm/` : script engine, text, skip and auto
-- `src/video/` : videos and subtitles
-- `profiles/sg-pc/*.lua` : positions, timings, buttons, patches and mods (no C++ needed)
+## Credits
 
-## Debug
-
-- `log.txt` in /switch/sg-pc; set `LogLvl = "Info"` in settings.toml for more
-- Crash report in /atmosphere/crash_reports: take the offset after the program's name, then
-
-      aarch64-none-elf-addr2line -Cfpe symbols/sg-pc-1.6.1.elf 0x123456
-
-## Private use
-
-Contains patches of Tyranor-Next-MAGES that have no final licence, and code for two other games
-(`src/games/noah`, `src/games/sg0`) partly translated from those games. Do not publish. No STEINS;GATE game files and no files of
-the translation patches are included.
+- MAGES. / 5pb. and Nitroplus - STEINS;GATE
+- [Committee of Zero](https://github.com/CommitteeOfZero) and contributors - [impacto](https://github.com/CommitteeOfZero/impacto).
+- [Tyranor-Next-MAGES](https://github.com/SIRENA-Core/Tyranor-Next-MAGES) (SIRENA-Core)
+- raynorpat ([libbink2](https://github.com/raynorpat/libbink2)), Konstantin Shishkov, Paul B Mahol - Bink 2 video decoding
+- devkitPro, libnx, Mesa, and the authors of all the libraries
