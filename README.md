@@ -23,6 +23,17 @@ STEINS;GATE (Steam) on the Nintendo Switch. Uses your own copy.
 2. Copy your Steam folder's contents (patched on the PC or not) into `/switch/sg-pc/game`.
 3. To update, replace `sg-pc.nro` only.
 
+## Gameplay footages captured on Switch v1
+<img width="1280" height="720" alt="2026123110185100" src="https://github.com/user-attachments/assets/7ae83910-eb73-4a2e-bf78-a70da6f68e67" />
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e1663372-e520-4ce1-9569-ccbf2dc6602c" />
+
+
+(Vietnamese patch)
+<img width="1280" height="720" alt="2026123114454400" src="https://github.com/user-attachments/assets/285aadfa-cf33-4847-ac23-31736abde5b5" />
+<img width="1280" height="720" alt="2026123114441600" src="https://github.com/user-attachments/assets/438dff25-e96f-45bb-9dd3-713cda756dff" />
+
+
 ## Build
 
 Linux or WSL with [devkitPro](https://devkitpro.org/), cmake, ninja and [vcpkg](https://github.com/microsoft/vcpkg):
