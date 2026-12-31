@@ -19,7 +19,7 @@ A port of STEINS;GATE (Steam) for the Nintendo Switch. Uses your own copy.
 - NOTE FOR MODS, PATCHES: YOU MUST PATCH THE GAME FOLDER ON PC FIRST
 
 ## Install
-
+Get the latest release [HERE](https://github.com/dofumo/steins-gate-nx/releases)
 1. Extract `sg-pc-switch.zip` then copy `/sg-pc` folder into `/switch`.
 2. Copy everything inside your Steam folder `STEINS;GATE` into `/switch/sg-pc/game`
 3. Install the .NSP file
