@@ -15,8 +15,8 @@ A port of STEINS;GATE (Steam) for the Nintendo Switch. Uses your own copy.
 # TESTED ON
 - Plain game
 - [Committee of Zero improvement patch](https://github.com/CommitteeOfZero/sghd-patch/releases)
-- [Gero Saga Vietnamese patch](https://gerosaga.com/post/hoan-thanh-steinsgate-viet-hoa-5)
-NOTE: YOU MUST PATCHED THE GAME FOLDER ON PC FIRST
+- [Gero Saga Vietnamese patch](https://gerosaga.com/post/hoan-thanh-steinsgate-viet-hoa-5) 
+- NOTE: YOU MUST PATCHED THE GAME FOLDER ON PC FIRST
 
 ## Install
 
