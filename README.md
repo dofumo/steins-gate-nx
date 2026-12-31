@@ -1,10 +1,10 @@
-Since Elite and Reboot is on switch, the publisher wouldn't release the original version to compete with them. Fucks corporate shits..
+Since Elite and Reboot is already on the switch, the publisher wouldn't release the original version to compete with them. Fucks corporate shits..
 
 The port runs on a modified version of [impacto](https://github.com/CommitteeOfZero/impacto), MAGES. engine reimplementation made by The Committee of Zero. Language patches and mods supported. 
 
 # STEINS;GATE NX
 
-STEINS;GATE (Steam) on the Nintendo Switch. Uses your own copy.
+A port of STEINS;GATE (Steam) for the Nintendo Switch. Uses your own copy.
 
 ## Resources used: 
 
