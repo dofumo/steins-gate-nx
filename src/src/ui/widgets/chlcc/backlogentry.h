@@ -1,0 +1,27 @@
+#pragma once
+
+#include "../backlogentry.h"
+#include "../label.h"
+
+namespace Impacto {
+namespace UI {
+namespace Widgets {
+namespace CHLCC {
+
+class BacklogEntry : public Widgets::BacklogEntry {
+ public:
+  BacklogEntry(Vm::BufferOffsetContext scrCtx, std::optional<int> audioId,
+               int characterId, glm::vec2 pos);
+
+  void Render() override;
+
+ private:
+  Label BeforeNametagLabel;
+  Label NametagLabel;
+  Label AfterNametagLabel;
+};
+
+}  // namespace CHLCC
+}  // namespace Widgets
+}  // namespace UI
+}  // namespace Impacto

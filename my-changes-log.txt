@@ -1,0 +1,27 @@
+dafc7821 2026-12-31 1.6.1: phone attachments
+6ca7fb88 2026-12-31 Release 1.6: the Vietnamese patch; the patches' subtitle fonts
+8ba79c2e 2026-12-31 Vietnamese patch (Gero Saga): font layout, moved pictures, dates, keys found by their drawing
+80b9676e 2026-12-31 libdeflate: the x86 files that .gitignore hid
+21e1fb6b 2026-12-31 Restore run.sh
+2a5c34c1 2026-12-31 Remove a local test script
+eb7200e2 2026-12-31 Release 1.5.1: answers the console when it is closed
+5cb2e893 2026-12-31 Title menu: a choice from the start with buttons; 1.5
+31cd2fd4 2026-12-31 Subtitles over Bink movies; menus give the input back after a screen closes; single-step test tools
+1e9e099a 2026-12-30 Screens, text and box follow the game's own counters; straight 16-frame fades; plain message box
+d685ed29 2026-12-30 Release 1.4
+f6428407 2026-12-30 Release 1.3
+6f45c0b0 2026-12-30 Release 1.2
+249f1819 2026-12-30 Movies never stand still when decoding is slow
+71444de9 2026-12-30 Backlog pages like the original
+76b7de90 2026-12-30 Blending of pictures over the scene, missing transitions, text speed of the original, sound driver fix
+e75b57f8 2026-12-30 Card timing for tests
+24bec274 2026-12-30 Videos and sounds stream in the background; no reduced copies of pictures
+1b407eb1 2026-12-30 Letter widths from Game.exe, phone in use hides gear and labels, whole-pixel letter steps
+d6af15f3 2026-12-30 Real waiting gear, AUTO/SKIP corner and button labels
+939195e6 2026-12-30 Release 1.1
+a8c8e0b0 2026-12-30 Backlog without the other game's veil; any button shows hidden text
+11564590 2026-12-30 Config default, slot lock, hints
+0e7fade9 2026-12-30 Controls, backlog, save screens, auto/skip, preloading, pacing
+9efc716a 2026-12-30 Release 1.0
+fff49366 2026-12-30 word wrap, config hints, input fixes
+7ed3d477 2026-12-30 Switch port work: buttons, saves, bink fixes
