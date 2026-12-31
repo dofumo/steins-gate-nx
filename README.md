@@ -30,6 +30,8 @@ Get the latest release [HERE](https://github.com/dofumo/steins-gate-nx/releases)
 4. To update, replace `sg-pc.nro` only.
 
 ## Gameplay footages captured on Switch v1 (MAY CONTAIN SPOILERS)
+<details>
+<summary>Spoiler — click to reveal</summary>
 
 ### (Plain game)
 <img width="1280" height="720" alt="2026123110185100" src="https://github.com/user-attachments/assets/7ae83910-eb73-4a2e-bf78-a70da6f68e67" />
@@ -46,6 +48,9 @@ Get the latest release [HERE](https://github.com/dofumo/steins-gate-nx/releases)
 <img width="1280" height="720" alt="2026123114454400" src="https://github.com/user-attachments/assets/285aadfa-cf33-4847-ac23-31736abde5b5" />
 
 <img width="1280" height="720" alt="2026123114441600" src="https://github.com/user-attachments/assets/438dff25-e96f-45bb-9dd3-713cda756dff" />
+
+
+</details>
 
 
 ## Build
