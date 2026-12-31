@@ -1,0 +1,31 @@
+#pragma once
+
+#include "../../ui/sysmesbox.h"
+#include "../../ui/widgets/button.h"
+
+namespace Impacto {
+namespace UI {
+namespace CC {
+
+class SysMesBox final : public UI::SysMesBox {
+ public:
+  virtual void Update(float dt) override;
+  virtual void UpdateInput(float dt) override;
+  virtual void Render() override;
+
+ private:
+  void ChoiceItemOnClick(UI::Widgets::Button* target) override;
+
+  void AddMessageItems() override;
+  void AddChoiceItems() override;
+
+  UI::Widgets::Button* WidgetOK;
+  UI::Widgets::Button* WidgetYes;
+  UI::Widgets::Button* WidgetNo;
+
+  float BoxAnimCount = 0.0f;
+};
+
+}  // namespace CC
+}  // namespace UI
+}  // namespace Impacto
