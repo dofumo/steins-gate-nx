@@ -6,6 +6,10 @@ This port runs on a modified version of [impacto](https://github.com/CommitteeOf
 
 A port of STEINS;GATE (Steam) for the Nintendo Switch. Uses your own copy.
 
+<p align="center">
+  <a href="https://ko-fi.com/dofumo"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
+</p>
+
 ## Resources used: 
 
 [impacto](https://github.com/CommitteeOfZero/impacto), [devkitPro](https://devkitpro.org/), [libnx](https://github.com/switchbrew/libnx),
