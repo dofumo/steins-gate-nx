@@ -1,6 +1,6 @@
 Since Elite and Reboot are on the switch, the publisher wouldn't release the original version to compete with them. Fucks corporate shits..
 
-The port runs on a modified version of [impacto](https://github.com/CommitteeOfZero/impacto), MAGES. engine reimplementation made by The Committee of Zero. Language patches and mods supported. 
+This port run on a modified version of [impacto](https://github.com/CommitteeOfZero/impacto), MAGES. engine reimplementation made by The Committee of Zero. Language patches and mods supported. 
 
 # STEINS;GATE NX
 
