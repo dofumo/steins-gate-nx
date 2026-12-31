@@ -31,7 +31,7 @@ Get the latest release [HERE](https://github.com/dofumo/steins-gate-nx/releases)
 
 ## Gameplay footages captured on Switch v1 (MAY CONTAIN SPOILERS)
 <details>
-<summary>Spoiler — click to reveal</summary>
+<summary>Spoiler - click to reveal</summary>
 
 ### (Plain game)
 <img width="1280" height="720" alt="2026123110185100" src="https://github.com/user-attachments/assets/7ae83910-eb73-4a2e-bf78-a70da6f68e67" />
