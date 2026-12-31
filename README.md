@@ -29,7 +29,8 @@ Get the latest release [HERE](https://github.com/dofumo/steins-gate-nx/releases)
 3. Install the .NSP file
 4. To update, replace `sg-pc.nro` only.
 
-## Gameplay footages captured on Switch v1
+## Gameplay footages captured on Switch v1 (MAY CONTAIN SPOILERS)
+
 ### (Plain game)
 <img width="1280" height="720" alt="2026123110185100" src="https://github.com/user-attachments/assets/7ae83910-eb73-4a2e-bf78-a70da6f68e67" />
 
