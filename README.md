@@ -12,7 +12,7 @@ A port of STEINS;GATE (Steam) for the Nintendo Switch. Uses your own copy.
   [Mesa](https://github.com/devkitPro/mesa) (OpenGL), [SDL3](https://github.com/libsdl-org/SDL), [OpenAL Soft](https://github.com/kcat/openal-soft),
   [FFmpeg](https://github.com/FFmpeg/FFmpeg), [libbink2](https://github.com/raynorpat/libbink2), [libass](https://github.com/libass/libass)
 
-# TESTED ON
+# TESTED 
 - Plain game
 - [Committee of Zero improvement patch](https://github.com/CommitteeOfZero/sghd-patch/releases)
 - [Gero Saga Vietnamese patch](https://gerosaga.com/post/hoan-thanh-steinsgate-viet-hoa-5) 
